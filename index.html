@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saniya | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf8ff;
+    color: #302744;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 15px rgba(60,40,90,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #694b91;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #49365f;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #9870c5;
+}
+
+/* COMMON */
+.container {
+    width: 88%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+section {
+    padding: 65px 0;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #694b91;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #eee5ff, #f9f4ff);
+    border-radius: 25px;
+    padding: 75px 45px;
+    margin-top: 35px;
+    text-align: left;
+}
+
+.hero-tag {
+    color: #8065a3;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 18px 0;
+    color: #38264f;
+}
+
+.hero h2 {
+    color: #8060a7;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #655b70;
+    max-width: 550px;
+    font-size: 16px;
+}
+
+.main-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #694b91;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: #50346f;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #eee6f8;
+    box-shadow: 0 5px 20px rgba(65,40,95,0.06);
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #51396e;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #71697b;
+}
+
+/* ABOUT */
+.about-card {
+    border-left: 5px solid #9875c2;
+}
+
+/* EDUCATION */
+.education-card {
+    background: #f1eaff;
+}
+
+/* SKILLS */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: #eee5ff;
+    color: #604481;
+    border: 1px solid #dfd0f4;
+    padding: 13px 23px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* PROJECTS */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: white;
+    padding: 28px;
+    border-radius: 17px;
+    border: 1px solid #e8dcf5;
+    box-shadow: 0 5px 20px rgba(65,40,95,0.06);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(65,40,95,0.12);
+}
+
+.project-number {
+    color: #9875c2;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    margin: 10px 0;
+    color: #493361;
+}
+
+/* CONTACT */
+.contact-card {
+    background: linear-gradient(135deg, #eee5ff, #f8f3ff);
+    text-align: center;
+    border-radius: 20px;
+    padding: 35px 20px;
+}
+
+.contact-card p {
+    margin: 12px 0;
+    color: #59496d;
+}
+
+.contact-card a {
+    color: #604481;
+    font-weight: bold;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+footer {
+    background: #38264f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 650px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 45px 25px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Saniya.</div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<main>
+
+<!-- HOME -->
+<div class="container" id="home">
+    <section class="hero">
+        <div class="hero-tag">WELCOME TO MY PORTFOLIO</div>
+
+        <h1>Hi, I'm Saniya.</h1>
+
+        <h2>Computer Science Student</h2>
+
+        <p>
+            I am a B.Tech Computer Science student
+            passionate about technology and web development.
+            I enjoy learning new skills and creating
+            simple, creative websites.
+        </p>
+
+        <a href="#projects" class="main-btn">
+            Explore My Work →
+        </a>
+    </section>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card about-card">
+            <h3>A Little About Me</h3>
+
+            <p>
+                Hello! I am Saniya, a Computer Science
+                Engineering student. I am currently
+                learning web development and improving
+                my programming skills.
+                I believe in learning by doing and
+                building projects step by step.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section>
+    <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="card education-card">
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p>Computer Science and Engineering</p>
+            <p>Radharaman Engineering College, Bhopal</p>
+            <p>Currently Studying: 3rd Semester</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-list">
+            <span class="skill">C++ Basics</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Learning JavaScript</span>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 01</div>
+                <h3>My First Website</h3>
+                <p>
+                    A simple and beginner-friendly website
+                    created using HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">PROJECT 02</div>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    My personal portfolio website to
+                    showcase my skills, education and
+                    learning journey.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-card">
+            <h3>Let's Connect!</h3>
+
+            <p>
+                Feel free to contact me through email.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:saniyaabhaskar49@gmail.com">
+                    saniyaabhaskar49@gmail.com
+                </a>
+            </p>
+
+            <p>Location: Bhopal, Madhya Pradesh</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Saniya | Personal Portfolio</p>
+    <p>Designed with passion and creativity.</p>
+</footer>
+
+</body>
+</html>
